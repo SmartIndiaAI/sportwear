@@ -1,0 +1,15 @@
+/node_modules
+/vendor
+.env
+.env.*
+/public/storage
+/storage/*.key
+/storage/app/*
+/storage/framework/*
+/storage/logs/*
+/bootstrap/cache/*
+npm-debug.log
+yarn-error.log
+.DS_Store
+.idea
+.vscode
